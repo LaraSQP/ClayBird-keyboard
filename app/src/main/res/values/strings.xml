@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ClayBird</string>
+    <string name="enable_steps">1. Tap “Enable keyboard” and switch ClayBird on.\n2. Tap the box above, then choose ClayBird from the keyboard picker (the keyboard icon at the bottom right of the screen).</string>
+    <string name="enable_keyboard">Enable keyboard</string>
+    <string name="pick_keyboard">Choose keyboard</string>
+    <string name="test_hint">Tap here to test the keyboard</string>
+    <string name="settings_test_hint">Type here to try the keyboard</string>
+    <string name="settings_not_claybird">The keyboard below is not ClayBird, so changes will not show on it.</string>
+    <string name="settings_reset">Reset to defaults</string>
+    <string name="open_settings">Keyboard settings</string>
+    <string name="about_license">MIT License. Copyright (c) 2026 LaraSQP.</string>
+    <string name="about_warranty">Provided \u201cas is\u201d, without warranty of any kind.</string>
+    <string name="about_notices">Licenses and credits</string>
+</resources>

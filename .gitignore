@@ -1,0 +1,18 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+..out/
+.vscode/
+
+# release related stuff
+keystore.properties
+*.jks
+*.p12
+*.apk
+release/
